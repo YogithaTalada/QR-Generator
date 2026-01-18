@@ -1,4 +1,4 @@
-QR Code Generator
+QR Code Generator- 
       A simple web-based QR Code Generator built using HTML, CSS, and JavaScript. It converts user input (text or URLs) into downloadable QR code images using the QRServer API.
 Features
 Generate QR codes from text or URLs
